@@ -282,7 +282,7 @@ h1, h2, h3, nav, button { font-family: var(--font-sans); }
 .portrait-wrap {
   align-self: center;
   position: relative;
-  aspect-ratio: .72;
+  aspect-ratio: .80;
   overflow: hidden;
   border: 1px solid rgba(255,255,255,.2);
   border-radius: 1.65rem;
